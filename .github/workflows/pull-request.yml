@@ -47,10 +47,10 @@ jobs:
 
       - name: Secret scan
         if: always()
-        uses: sbaerlocher/.github/.github/actions/secret-scan@2026-12-11
+        uses: sbaerlocher/.github/.github/actions/secret-scan@2026-12-14
 
       - name: Evaluate needs
         if: always()
-        uses: sbaerlocher/.github/.github/actions/needs-gate@2026-12-11
+        uses: sbaerlocher/.github/.github/actions/needs-gate@2026-12-14
         with:
           needs: ${{ toJSON(needs) }}
